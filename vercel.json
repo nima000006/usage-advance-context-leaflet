@@ -1,3 +1,55 @@
 {
-  "rewrites": [{ "source": "/api/:path*", "destination": "/api/server.js" }]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "git": {
+    "deploymentEnabled": {
+      "review/spa-direct-routes": false
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/cities",
+      "destination": "/api/index?demoRoute=cities"
+    },
+    {
+      "source": "/api/cities/:id",
+      "destination": "/api/index?demoRoute=cities/:id"
+    },
+    {
+      "source": "/product",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/pricing",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/app",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/app/cities",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/app/cities/:id",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/app/countries",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/app/form",
+      "destination": "/index.html"
+    }
+  ],
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "db.json"
+    }
+  }
 }
