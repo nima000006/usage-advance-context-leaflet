@@ -3,14 +3,13 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-"scripts": {
-  "dev": "npx concurrently \"vite\" \"npx json-server --watch db.json --port 9000\"",
-  "build": "vite build",
-  "preview": "vite preview",
-  "server": "json-server --watch db.json --port 9000",
-  "start": "node api/server.js"
-},
-
+  "scripts": {
+    "dev": "npx concurrently \"vite\" \"npx json-server --watch db.json --port 9000\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server --watch db.json --port 9000",
+    "start": "npm run server"
+  },
   "dependencies": {
     "json-server": "^0.17.3",
     "leaflet": "^1.9.3",
